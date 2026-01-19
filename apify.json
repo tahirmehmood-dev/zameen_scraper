@@ -1,0 +1,18 @@
+{
+  "actor": {
+    "name": "Zameen Scraper",
+    "description": "Scrapes property data from Zameen",
+    "input": {
+      "start_page": {
+        "type": "integer",
+        "default": 1,
+        "min": 1
+      },
+      "end_page": {
+        "type": "integer",
+        "default": 10,
+        "min": 1
+      }
+    }
+  }
+}
